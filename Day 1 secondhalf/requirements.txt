@@ -1,0 +1,6 @@
+openai
+qdrant-client
+sentence-transformers
+tiktoken
+pypdf
+python-docx
